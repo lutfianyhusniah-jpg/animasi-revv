@@ -1,0 +1,94 @@
+body{
+
+margin:0;
+background:#F2D276;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+
+}
+
+.container{
+
+width:90%;
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:40px 40px;
+justify-items:center;
+
+}
+
+img{
+
+width:100px;
+
+}
+
+.hand-container{
+    position: relative;
+    width: 120px;
+    height: 120px;
+}
+
+.money{
+    width: 100px;
+}
+
+.coin{
+    position: absolute;
+    width: 90px;
+
+    top: 165px;      
+    left: 365px;    
+
+}
+
+.loc{
+    position: absolute;
+    width: 90px;
+
+    top: 160px;      
+    left: 1067px;    
+
+}
+
+.ceklis{
+    position: absolute;
+    width: 90px;
+
+    top: 317px;      
+    left: 118px;    
+}
+
+.paket{
+    position: absolute;
+    width: 90px;
+
+    top: 323px;      
+    left: 357px;    
+}
+
+.luc{
+    position: absolute;
+    width: 90px;
+
+    top: 317px;      
+    left: 594px;    
+}
+
+.air{
+    position: absolute;
+    width: 90px;
+
+    top: 319px;      
+    left: 825px;    
+}
+
+.tulisan{
+    position: absolute;
+    width: 90px;
+
+    top: 317px;      
+    left: 1062px;    
+}
